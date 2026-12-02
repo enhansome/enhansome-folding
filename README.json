@@ -406,7 +406,7 @@
             "open_issues": 94,
             "owner": "lurk-lab",
             "repo": "lurk-beta",
-            "stars": 453,
+            "stars": 454,
             "topics": [
               "compiler",
               "cryptography",
@@ -477,8 +477,8 @@
                 "id": 176679636,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T10:20:50Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-02T14:47:55Z",
+                "open_issues": 4,
                 "owner": "filecoin-project",
                 "repo": "bellperson",
                 "stars": 207,
@@ -536,7 +536,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:28:06.846Z",
+    "last_updated": "2026-12-02T16:18:00.811Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of zero-knowledge folding schemes",
